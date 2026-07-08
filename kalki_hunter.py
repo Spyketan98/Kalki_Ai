@@ -19,8 +19,8 @@ print(f"[+] Kalki AI Phase 3 Scanning started for: {target}")
 
 # TELEGRAM ALERT FUNCTION
 def send_kalki_alert(message):
-    token = "8638186676:AAFXfpBPjfPjmmeEy6yZAhTaNzhvknMO4yw"  # <-- Yahan apna Telegram Bot Token daalein
-    chat_id = "6121551287"   # <-- Yahan apni Chat ID daalein
+    token = "YOUR_BOT_TOKEN_HERE"  # <-- Yahan apna Telegram Bot Token daalein
+    chat_id ="YOUR_CHAT_ID_HERE"   # <-- Yahan apni Chat ID daalein
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     payload = {"chat_id": chat_id, "text": message}
     try:
